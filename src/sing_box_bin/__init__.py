@@ -5,7 +5,7 @@ from pathlib import Path
 
 __all__ = ["get_bin_path"]
 
-__version__ = "1.14.12"
+__version__ = "1.14.13"
 
 
 def get_bin_path() -> Path:
